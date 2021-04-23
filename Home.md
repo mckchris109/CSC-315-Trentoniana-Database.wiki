@@ -67,4 +67,6 @@ Admin:
 ![](https://github.com/TCNJ-degoodj/stage-iv-group-13/blob/main/wiki-pictures/Queries5.png)
 ![](https://github.com/TCNJ-degoodj/stage-iv-group-13/blob/main/wiki-pictures/Queries6.png)
 
+If a user attempts to delete data from the database with an invalid or null entry, no changes are made and the page is refreshed.
+If a user searches without specifying any information, all of the information will be given.
 Updated on: 4/23/21
