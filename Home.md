@@ -51,9 +51,8 @@ Transactions
 
 User:
 1. Search based on speaker
-2. Search based on date
-3. Search based on contents
-4. Propose a change
+2. Search based on contents
+3. Propose a change
 
 Admin:
 1. Add a new entry
@@ -68,4 +67,4 @@ Admin:
 ![](https://github.com/TCNJ-degoodj/stage-iv-group-13/blob/main/wiki-pictures/Queries5.png)
 ![](https://github.com/TCNJ-degoodj/stage-iv-group-13/blob/main/wiki-pictures/Queries6.png)
 
-Updated on: 4/1/21
+Updated on: 4/23/21
