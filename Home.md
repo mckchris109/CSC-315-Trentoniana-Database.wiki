@@ -68,10 +68,18 @@ Admin:
 ![](https://github.com/TCNJ-degoodj/stage-iv-group-13/blob/main/wiki-pictures/Queries6.png)
 
 Images of the UI:
-Home Screen
+Home Screen:
+User can search using different categories, propose changes, and login to the admin page. When a new user access this page, a table is updated to track the number user they are and the date they accessed it.
 ![](https://github.com/TCNJ-degoodj/stage-v-group-13/blob/main/Pictures/Home%20Screen.JPG)
 Results When View All Entries Selected
 ![](https://github.com/TCNJ-degoodj/stage-v-group-13/blob/main/Pictures/Results.JPG)
+After a User Suggests a Change, They are Redirected to This Page Which Shows the Change They Suggested
+![](https://github.com/TCNJ-degoodj/stage-v-group-13/blob/main/Pictures/Propose%20Change.JPG)
+Admin Page:
+Admins can update, insert, and delete entries from the dataset.  They can also view the users, user changes, and other admins.  They can update the status on suggested updates and insert and delete admins. In the python code, it checks that the admin inserts entries that do not already exist, provide a valid primary key for the entry they wish to update, and a valid primary key for the entry they wish to delete. This prevents users from breaking the database.
+![](https://github.com/TCNJ-degoodj/stage-v-group-13/blob/main/Pictures/Admin%20Page.JPG)
+
+
 
 If a user attempts to delete data from the database with an invalid or null entry, no changes are made and the page is refreshed.
 If a user searches without specifying any information, all of the information will be given.
