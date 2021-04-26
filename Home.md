@@ -69,7 +69,7 @@ Admin:
 
 Images of the UI:
 Home Screen:
-User can search using different categories, propose changes, and login to the admin page. When a new user access this page, a table is updated to track the number user they are and the date they accessed it.
+User can search using different categories, propose changes, and login to the admin page. When a new user access this page, a table is updated to track the number user they are and the date they accessed it. Users can search using different categories. When searching by name, the name does not need to be the full name to find the desired entry. If a user searches without specifying any information, all of the information will be given.
 ![](https://github.com/TCNJ-degoodj/stage-v-group-13/blob/main/Pictures/Home%20Screen.JPG)
 Results When View All Entries Selected
 ![](https://github.com/TCNJ-degoodj/stage-v-group-13/blob/main/Pictures/Results.JPG)
@@ -80,7 +80,4 @@ Admins can update, insert, and delete entries from the dataset.  They can also v
 ![](https://github.com/TCNJ-degoodj/stage-v-group-13/blob/main/Pictures/Admin%20Page.JPG)
 
 
-
-If a user attempts to delete data from the database with an invalid or null entry, no changes are made and the page is refreshed.
-If a user searches without specifying any information, all of the information will be given.
 Updated on: 4/23/21
