@@ -90,5 +90,7 @@ Admin viewing all of the users
 Admin viewing suggestions by status
 ![](https://github.com/TCNJ-degoodj/stage-v-group-13/blob/main/Pictures/Suggestions%20by%20status.JPG)
 
+Final Report:
+https://github.com/mckchris109/CSC-315-Trentoniana-Database/blob/main/documents.md/Group%2013%20Final%20Report.pdf
 
-Updated on: 4/23/21
+Updated on: 5/7/21
